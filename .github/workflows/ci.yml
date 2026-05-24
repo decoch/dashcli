@@ -22,7 +22,7 @@ jobs:
       - name: Verify formatting
         run: test -z "$(gofmt -l $(git ls-files '*.go'))"
       - run: go vet ./...
-      - uses: golangci/golangci-lint-action@v9.2.0
+      - uses: golangci/golangci-lint-action@v9.2.1
         with:
           version: v2.11.4
 
